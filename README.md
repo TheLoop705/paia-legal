@@ -1,2 +1,3 @@
-# paia-legal
-Privacy notice and terms of use for PAIA personal banking access
+# PAIA
+
+[Privacy notice](https://theloop705.github.io/paia-legal/privacy/) · [Terms of use](https://theloop705.github.io/paia-legal/terms/)
